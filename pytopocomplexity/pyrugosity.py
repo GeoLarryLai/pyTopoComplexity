@@ -3,7 +3,7 @@ import numpy as np
 import rasterio
 import dask.array as da
 from dask.diagnostics import ProgressBar
-from numba import jit
+from ._numba_compat import jit
 from scipy.ndimage import generic_filter
 from tqdm.auto import tqdm
 import matplotlib.pyplot as plt

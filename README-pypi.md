@@ -23,6 +23,7 @@ or from `conda-forge` repository with `conda`:
 ```
 conda install pytopocomplexity
 ```
+On Intel Macs, `numba` has no `pip` wheels, so pyTopoComplexity installs without it and runs slower. For full speed there, run `conda install -c conda-forge numba`.
 
 ## Modules for Surface Complexity Measurement
 
@@ -83,7 +84,7 @@ For **pyTopoComplexity** package"
 * `dask` >= 2021.0
 * `matplotlib` >= 3.3
 * `tqdm` >= 4.0
-* `numba` >= 0.50
+* `numba` >= 0.50 (optional on Intel Macs)
 * `statsmodels` >= 0.12
 
 ## License

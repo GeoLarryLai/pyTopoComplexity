@@ -5,7 +5,7 @@ with open("README-pypi.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="pytopocomplexity",
-    version="1.1.3",
+    version="1.1.4",
     author="Larry Syu-Heng Lai",
     author_email="larrysyuhenglai@gmail.com",
     description="A package for multiscale topographic complexity analysis", 
@@ -25,9 +25,8 @@ setup(
         "dask>=2021.0",
         "matplotlib>=3.3",
         "tqdm>=4.0",
-        "numba>=0.50",
+        "numba>=0.50; sys_platform != 'darwin' or platform_machine != 'x86_64'",
         "statsmodels>=0.12",
-        "gdal>=3.0",
         "ipython>=7.0",
         "imageio>=2.9"
     ],

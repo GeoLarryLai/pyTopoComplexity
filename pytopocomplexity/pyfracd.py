@@ -2,7 +2,7 @@ import os
 import numpy as np
 import rasterio
 import matplotlib.pyplot as plt
-from numba import jit
+from ._numba_compat import jit
 from tqdm.auto import tqdm
 from multiprocessing import Pool, cpu_count
 from matplotlib.colors import LightSource

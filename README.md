@@ -46,6 +46,7 @@ or from `conda-forge` repository with `conda`:
 ```
 conda install pytopocomplexity
 ```
+On Intel Macs, `numba` has no `pip` wheels, so pyTopoComplexity installs without it and runs slower. For full speed there, run `conda install -c conda-forge numba`.
 To run the simulations for landscape evolution in the [**Landlab_simulation.ipynb**](https://github.com/GeoLarryLai/pyTopoComplexity/blob/main/Landlab_simulation.ipynb), users need to install [Landlab](https://landlab.readthedocs.io/en/latest/index.html) in addition to **pyTopoComplexity**. Please visit [Landlab](https://landlab.readthedocs.io/en/latest/index.html)'s installation instruction on CSDMS website: https://landlab.readthedocs.io/en/latest/installation.html.
 
 ## Workflow
@@ -159,7 +160,7 @@ For **pyTopoComplexity** package"
 * `dask` >= 2021.0
 * `matplotlib` >= 3.3
 * `tqdm` >= 4.0
-* `numba` >= 0.50
+* `numba` >= 0.50 (optional on Intel Macs)
 * `statsmodels` >= 0.12
 
 Additional packages for Jupyter Notebook pyTopoComplexity examples:
@@ -167,7 +168,6 @@ Additional packages for Jupyter Notebook pyTopoComplexity examples:
 * `jupyter` >= 1.0
 * `IPython` >= 7.0
 * `imageio` >= 2.9
-* `gdal` >= 3.0
 
 For landscape smoothing simulation:
 * [`landlab`](https://landlab.readthedocs.io/en/latest/index.html) >= 2.7
